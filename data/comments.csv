@@ -1,0 +1,8 @@
+CustomerID,Date_of_Comment,Comment,Author,Comment_Type
+C001,2023-06-15 10:30:00,Client called to discuss portfolio rebalancing. Prefers lower equity exposure for Q3.,Alice Moreau,Client Request
+C001,2023-09-02 14:15:00,Reviewed risk profile — updated to moderate-conservative following client request.,Alice Moreau,Portfolio Review
+C002,2023-03-10 09:00:00,Annual review completed. Client satisfied with performance. Discussed increasing allocation to fixed income.,Bruno Kessler,Portfolio Review
+C002,2024-01-20 11:45:00,Compliance documentation renewed. KYC updated with new corporate structure.,Bruno Kessler,Compliance / KYC
+C004,2023-07-05 16:20:00,Client exploring M&A options. May require additional liquidity in H2 2023.,Carlos Vega,Complex Situation
+C005,2024-02-14 08:30:00,New mandate signed for ESG-focused portfolio. Transition plan to be completed by Q2.,Diana Lim,Client Request
+C002,2026-05-06 22:45:10,Test Tesst,Test,Meeting Notes

@@ -1,0 +1,20 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# Streamlit native theme configuration
+#
+# These six values control the chrome that Streamlit renders itself
+# (sidebar background, header bar, button accent, base text, widget highlights).
+#
+# HOW TO REBRAND FOR A NEW PROJECT
+# ─────────────────────────────────
+# 1. Change the hex values below.
+# 2. Mirror `primaryColor` in utils/theme.py → THEME["primary"].
+# 3. Mirror `backgroundColor` → THEME["bg"], etc.
+# 4. Run the app — both layers update automatically.
+# ─────────────────────────────────────────────────────────────────────────────
+
+[theme]
+primaryColor             = "#0066CC"   # Accent: buttons, links, active widgets
+backgroundColor          = "#FFFFFF"   # Main canvas background
+secondaryBackgroundColor = "#F4F6F9"   # Sidebar + input widget fill
+textColor                = "#1A1A2E"   # Body text
+font                     = "sans serif"
